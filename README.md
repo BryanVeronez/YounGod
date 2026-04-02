@@ -1,3 +1,4 @@
 # YounGod
 learning
-meu projeto
+meu projeto 
+tentando entender isso aqui
