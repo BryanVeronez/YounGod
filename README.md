@@ -1,4 +1,5 @@
 # YounGod
 learning
 meu projeto 
-tentando entender isso aqui
+
+modificando o estudo 
